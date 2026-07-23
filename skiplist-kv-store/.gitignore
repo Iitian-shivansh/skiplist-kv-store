@@ -1,0 +1,6 @@
+build/
+.cache/
+*.o
+*.obj
+*.exe
+results.csv

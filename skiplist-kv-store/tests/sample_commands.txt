@@ -1,0 +1,14 @@
+insert 10 ten
+insert 20 twenty
+insert 5 five
+size
+get 10
+get 15
+insert 15 fifteen
+range 5 15
+delete 10
+delete 99
+size
+get 10
+range 0 100
+exit
